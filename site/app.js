@@ -19,7 +19,6 @@ let area = null, selected = null;
 document.title = data.title.toLowerCase();
 $('title').textContent = data.title;
 $('summary').textContent = `${places.length} places, ${areas.length} areas`;
-$('source').href = data.listUrl;
 $('legend').lastElementChild.textContent = `Touching circles are within ${data.walkMeters} m`;
 
 /* ---------- map ---------- */
@@ -145,6 +144,11 @@ function openPlace(p) {
 addEventListener('hashchange', () => route());
 $('world').onclick = () => go('');
 $('search').oninput = render;
+$('toggle').onclick = () => {
+  const closed = document.body.classList.toggle('collapsed');
+  $('toggle').setAttribute('aria-expanded', !closed);
+  if (!closed) $('list').querySelector('.on')?.scrollIntoView({ block: 'center' });
+};
 
 /* ---------- list ---------- */
 function placeRow(p) {
@@ -188,5 +192,7 @@ function render() {
   }
   $('list').replaceChildren(...(out.length ? out : [el('p', 'none', 'No places match that search.')]));
   $('list').scrollTop = top;
+  // On phones, shows the chosen place while the menu is closed.
+  $('picked').replaceChildren(...(selected ? [placeRow(selected)] : []));
 }
 render();

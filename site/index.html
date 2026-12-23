@@ -14,10 +14,11 @@
   <header>
     <h1 id="title">travel plans</h1>
     <p id="summary"></p>
+    <button id="toggle" type="button" aria-expanded="true" aria-controls="search list" aria-label="Places menu"></button>
   </header>
   <input id="search" type="search" placeholder="Search places" aria-label="Search places" autocomplete="off">
   <nav id="list" aria-label="Places"></nav>
-  <footer><a id="source" target="_blank" rel="noopener">Open the Google Maps list</a></footer>
+  <div id="picked"></div>
 </aside>
 <main>
   <div id="map"></div>

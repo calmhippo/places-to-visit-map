@@ -23,7 +23,7 @@ const places = config.hideBareAddresses ? list.places.filter(p => !isBareAddress
 const hidden = list.places.length - places.length;
 if (hidden) console.log(`Left out ${hidden} bare street address(es)`);
 const next = JSON.stringify({
-  title: list.title, listUrl: config.listUrl, walkMeters: config.walkMeters, areas: buildAreas(places, config),
+  title: list.title, walkMeters: config.walkMeters, areas: buildAreas(places, config),
 }, null, 1) + '\n';
 const prev = await readFile(out, 'utf8').catch(() => '');
 if (next === prev) console.log('No changes');
