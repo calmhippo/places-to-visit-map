@@ -1,0 +1,14 @@
+{
+  "listUrl": "https://maps.app.goo.gl/gTCKibVRiNk5szNfA",
+  "hideBareAddresses": true,
+  "areaRadiusKm": 35,
+  "walkMeters": 800,
+  "renameAreas": {
+    "New York City": "New York",
+    "Cockburn Town": "Grand Turk",
+    "Napili-Honokowai": "West Maui",
+    "Haiku-Pauwela": "Haiku",
+    "Thousand Oaks": "Malibu",
+    "Takamatsu": "Naoshima"
+  }
+}

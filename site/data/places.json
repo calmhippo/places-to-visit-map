@@ -1,0 +1,1421 @@
+{
+ "title": "Travel plans",
+ "listUrl": "https://maps.app.goo.gl/gTCKibVRiNk5szNfA",
+ "walkMeters": 800,
+ "areas": [
+  {
+   "id": "tokyo",
+   "name": "Tokyo",
+   "country": "Japan",
+   "groups": [
+    [
+     {
+      "id": "6924438238451597353:-8467435299051837248",
+      "name": "Ginza Itoya",
+      "note": "",
+      "address": "2 Chome-7-15 Ginza, Chuo City, Tokyo 104-0061, Japan",
+      "lat": 35.6731273,
+      "lng": 139.7672138,
+      "url": "https://maps.google.com/?cid=9979308774657714368"
+     },
+     {
+      "id": "6924438242732911049:2337757795199347901",
+      "name": "HANDS Ginza",
+      "note": "",
+      "address": "Japan, 〒104-0061 Tokyo, Chuo City, Ginza, 2 Chome−2−14 マロニエゲート 15 9F",
+      "lat": 35.6743799,
+      "lng": 139.76540599999998,
+      "url": "https://maps.google.com/?cid=2337757795199347901"
+     },
+     {
+      "id": "6924437259263467275:-1986259053633864239",
+      "name": "Onitsuka Tiger Ginza Red Concept Store",
+      "note": "",
+      "address": "Seisyokan building, 4 Chome-5-1 Ginza, Chuo City, Tokyo 104-0061, Japan",
+      "lat": 35.672224899999996,
+      "lng": 139.7654835,
+      "url": "https://maps.google.com/?cid=16460485020075687377"
+     },
+     {
+      "id": "6924437416851505101:4407589467395726153",
+      "name": "Onitsuka Tiger NIPPON MADE Tokyo Midtown Yaesu Store",
+      "note": "",
+      "address": "Japan, 〒104-0028 Tokyo, Chuo City, Yaesu, 2 Chome−2−1 東京ミッドタウン八重洲 1F",
+      "lat": 35.6794084,
+      "lng": 139.7689311,
+      "url": "https://maps.google.com/?cid=4407589467395726153"
+     },
+     {
+      "id": "6924437772916178477:8451768173146282357",
+      "name": "Onitsuka Tiger Orange Concept Store",
+      "note": "",
+      "address": "Japan, 〒104-0061 Tokyo, Chuo City, Ginza, 6 Chome−5−6 銀座美術館ビル",
+      "lat": 35.6709342,
+      "lng": 139.76189159999998,
+      "url": "https://maps.google.com/?cid=8451768173146282357"
+     },
+     {
+      "id": "6924437354379934999:5742565192093016895",
+      "name": "SEIKO DREAM SQUARE",
+      "note": "",
+      "address": "4 Chome-4-10 Ginza, Chuo City, Tokyo 104-0061, Japan",
+      "lat": 35.6717823,
+      "lng": 139.764609,
+      "url": "https://maps.google.com/?cid=5742565192093016895"
+     },
+     {
+      "id": "6924437678515377995:-6426269933601132672",
+      "name": "The Seiko Museum Ginza",
+      "note": "",
+      "address": "4 Chome-3-13 Ginza, Chuo City, Tokyo 104-0061, Japan",
+      "lat": 35.6723995,
+      "lng": 139.7644109,
+      "url": "https://maps.google.com/?cid=12020474140108418944"
+     }
+    ],
+    [
+     {
+      "id": "6924439295980827515:-7767983039995943776",
+      "name": "Disk Union Shinjuku Second Hand Record Store",
+      "note": "",
+      "address": "Japan, 〒160-0022 Tokyo, Shinjuku City, Shinjuku, 3 Chome−17−5 Ｔ＆ＴⅢビル ３階",
+      "lat": 35.6919865,
+      "lng": 139.7030821,
+      "url": "https://maps.google.com/?cid=10678761033713607840"
+     },
+     {
+      "id": "6924439206756382715:-172064519035503015",
+      "name": "HANDS Shinjuku Store",
+      "note": "",
+      "address": "Times Square Building, 2～7F, 5 Chome-24-2 Sendagaya, Shibuya, Tokyo 151-0051, Japan",
+      "lat": 35.6870997,
+      "lng": 139.7024381,
+      "url": "https://maps.google.com/?cid=18274679554674048601"
+     },
+     {
+      "id": "6924439297157397627:8074683725971574277",
+      "name": "Tower Records Shinjuku",
+      "note": "",
+      "address": "Japan, 〒160-0022 Tokyo, Shinjuku City, Shinjuku, 3 Chome−37−1 フラッグスビル 9～10F",
+      "lat": 35.689859999999996,
+      "lng": 139.7015879,
+      "url": "https://maps.google.com/?cid=8074683725971574277"
+     }
+    ],
+    [
+     {
+      "id": "6924441657725917211:-3659030225997626756",
+      "name": "Kamata knife store",
+      "note": "",
+      "address": "Japan, 〒111-0035 Tokyo, Taito City, Nishiasakusa, 2 Chome−6−5 第二吉田ビル",
+      "lat": 35.7130156,
+      "lng": 139.7887826,
+      "url": "https://maps.google.com/?cid=14787713847711924860"
+     },
+     {
+      "id": "6924441373123319785:2418258086178203790",
+      "name": "Kitchen World TDI",
+      "note": "",
+      "address": "Japan, 〒111-0036 Tokyo, Taito City, Matsugaya, 1 Chome−9−12 ＳＰＫビル 1F",
+      "lat": 35.7114207,
+      "lng": 139.7882017,
+      "url": "https://maps.google.com/?cid=2418258086178203790"
+     },
+     {
+      "id": "6924441893078065651:7996039845670267889",
+      "name": "Niimi Kitchenware",
+      "note": "",
+      "address": "1 Chome-4-4 Nishiasakusa, Taito City, Tokyo 111-0035, Japan",
+      "lat": 35.7105867,
+      "lng": 139.7884556,
+      "url": "https://maps.google.com/?cid=7996039845670267889"
+     }
+    ],
+    [
+     {
+      "id": "6924438234175715361:-1953473286792773384",
+      "name": "BEAMS ROPPONGI HILLS",
+      "note": "carries CW&T goods",
+      "address": "",
+      "lat": 35.660452299999996,
+      "lng": 139.7292314,
+      "url": "https://maps.google.com/?cid=16493270786916778232"
+     },
+     {
+      "id": "6924437929419268711:4486505173830218704",
+      "name": "Japan Industrial Design Association / JIDA",
+      "note": "",
+      "address": "Japan, 〒106-0032 Tokyo, Minato City, Roppongi, 5 Chome−17−1 AXISビル 4F",
+      "lat": 35.6613221,
+      "lng": 139.73653199999998,
+      "url": "https://maps.google.com/?cid=4486505173830218704"
+     }
+    ],
+    [
+     {
+      "id": "6924438485963897651:2542779958082201348",
+      "name": "BicCamera AKIBA",
+      "note": "",
+      "address": "4 Chome-1-１ Sotokanda, Chiyoda City, Tokyo 101-0021, Japan",
+      "lat": 35.6997609,
+      "lng": 139.7716629,
+      "url": "https://maps.google.com/?cid=2542779958082201348"
+     },
+     {
+      "id": "6924438486657975663:7061239041517159531",
+      "name": "HARD OFF Akihabara 1st store",
+      "note": "",
+      "address": "Japan, 〒101-0021 Tokyo, Chiyoda City, Sotokanda, 3 Chome−11−2 Rock Building, 2F/3F B1",
+      "lat": 35.7005462,
+      "lng": 139.7705561,
+      "url": "https://maps.google.com/?cid=7061239041517159531"
+     }
+    ],
+    [
+     {
+      "id": "6924439062991958457:-1960080528226928350",
+      "name": "GYRE",
+      "note": "CW&T rec",
+      "address": "",
+      "lat": 35.6673861,
+      "lng": 139.70691109999999,
+      "url": "https://maps.google.com/?cid=16486663545482623266"
+     },
+     {
+      "id": "6924439061377445765:-6793780403344719384",
+      "name": "Snoopy Town",
+      "note": "",
+      "address": "Japan, 〒150-0001 Tokyo, Shibuya, Jingumae, 6 Chome−1−9 キデイランド原宿店 B1F",
+      "lat": 35.667713899999995,
+      "lng": 139.7066139,
+      "url": "https://maps.google.com/?cid=11652963670364832232"
+     }
+    ],
+    [
+     {
+      "id": "6924439853242745659:-5143957580560216428",
+      "name": "Coconuts Disk Ikebukuro",
+      "note": "",
+      "address": "3 Chome-22-7 Nishiikebukuro, Toshima City, Tokyo 171-0021, Japan",
+      "lat": 35.7304843,
+      "lng": 139.7062647,
+      "url": "https://maps.google.com/?cid=13302786493149335188"
+     }
+    ],
+    [
+     {
+      "id": "6924553822308631943:-2377793901233534270",
+      "name": "D&DEPARTMENT TOKYO",
+      "note": "CW&T rec",
+      "address": "",
+      "lat": 35.6021667,
+      "lng": 139.6582379,
+      "url": "https://maps.google.com/?cid=16068950172476017346"
+     }
+    ],
+    [
+     {
+      "id": "6924437638515374455:3930316410239741589",
+      "name": "d47 Museum",
+      "note": "CW&T rec",
+      "address": "",
+      "lat": 35.6591041,
+      "lng": 139.703742,
+      "url": "https://maps.google.com/?cid=3930316410239741589"
+     }
+    ],
+    [
+     {
+      "id": "6924546411014734597:8578428730799543777",
+      "name": "Kichijōji",
+      "note": "Supposedly cool neighborhood ",
+      "address": "Musashino, Tokyo, Japan",
+      "lat": 35.704096,
+      "lng": 139.58020539999998,
+      "url": "https://maps.google.com/?cid=8578428730799543777"
+     }
+    ],
+    [
+     {
+      "id": "6924552798341695605:-4117594909605109317",
+      "name": "Montbell Futakotamagawa",
+      "note": "",
+      "address": "",
+      "lat": 35.613313999999995,
+      "lng": 139.6278077,
+      "url": "https://maps.google.com/?cid=14329149164104442299"
+     }
+    ],
+    [
+     {
+      "id": "6924551130372238979:-2182418092168056642",
+      "name": "Nakano Broadway",
+      "note": "",
+      "address": "5 Chome-52-15 Nakano, Nakano City, Tokyo 164-0001, Japan",
+      "lat": 35.7092475,
+      "lng": 139.6656524,
+      "url": "https://maps.google.com/?cid=16264325981541494974"
+     }
+    ],
+    [
+     {
+      "id": "6924436054921777765:3418246816299766146",
+      "name": "small worlds",
+      "note": "",
+      "address": "",
+      "lat": 35.6379228,
+      "lng": 139.7883556,
+      "url": "https://maps.google.com/?cid=3418246816299766146"
+     }
+    ],
+    [
+     {
+      "id": "6924437937012178643:8939438583186219214",
+      "name": "Snoopy Museum Tokyo",
+      "note": "",
+      "address": "3 Chome-1-4 Tsuruma, Machida, Tokyo 194-0004, Japan",
+      "lat": 35.5102487,
+      "lng": 139.4694843,
+      "url": "https://maps.google.com/?cid=8939438583186219214"
+     }
+    ],
+    [
+     {
+      "id": "6924440258161748533:-3844713692462757596",
+      "name": "style department",
+      "note": "CW&T rec",
+      "address": "",
+      "lat": 35.664296799999995,
+      "lng": 139.6934571,
+      "url": "https://maps.google.com/?cid=14602030381246794020"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "new-york",
+   "name": "New York",
+   "country": "United States",
+   "groups": [
+    [
+     {
+      "id": "-8520149244329276597:8831217389996805790",
+      "name": "Academy Record Annex",
+      "note": "",
+      "address": "242 Banker St, Brooklyn, NY 11222",
+      "lat": 40.7262705,
+      "lng": -73.9563998,
+      "url": "https://maps.google.com/?cid=8831217389996805790"
+     },
+     {
+      "id": "-8520142659772427519:-5713170154099995466",
+      "name": "Yoseka Stationery",
+      "note": "",
+      "address": "63 West St, Brooklyn, NY 11222",
+      "lat": 40.7285107,
+      "lng": -73.959155,
+      "url": "https://maps.google.com/?cid=12733573919609556150"
+     }
+    ],
+    [
+     {
+      "id": "-8520148988931041327:1248244721919946552",
+      "name": "Academy Records & CDs",
+      "note": "",
+      "address": "12 W 18th St, New York, NY 10011",
+      "lat": 40.7388185,
+      "lng": -73.99297109999999,
+      "url": "https://maps.google.com/?cid=1248244721919946552"
+     }
+    ],
+    [
+     {
+      "id": "-8520149139240325819:-8724677762162940981",
+      "name": "Bar Orai",
+      "note": "Found on reddit when looking for records bars",
+      "address": "212 E 52nd St 2nd fl, New York, NY 10022",
+      "lat": 40.7566694,
+      "lng": -73.9692585,
+      "url": "https://maps.google.com/?cid=9722066311546610635"
+     }
+    ],
+    [
+     {
+      "id": "-8520149227897539341:2152016837142696909",
+      "name": "Gelatin Labs - NYC",
+      "note": "",
+      "address": "37 E 1st St, New York, NY 10003",
+      "lat": 40.7239132,
+      "lng": -73.99020209999999,
+      "url": "https://maps.google.com/?cid=2152016837142696909"
+     }
+    ],
+    [
+     {
+      "id": "-8520149061795539129:5198487373252621947",
+      "name": "Generation Records",
+      "note": "",
+      "address": "210 Thompson St, New York, NY 10012",
+      "lat": 40.7288553,
+      "lng": -73.9991115,
+      "url": "https://maps.google.com/?cid=5198487373252621947"
+     }
+    ],
+    [
+     {
+      "id": "-8520146657846885615:8543462233081464321",
+      "name": "Honeycomb Hi-Fi Lounge",
+      "note": "Found on Reddit when looking for record bars",
+      "address": "74 5th Ave, Brooklyn, NY 11217",
+      "lat": 40.680733499999995,
+      "lng": -73.9776989,
+      "url": "https://maps.google.com/?cid=8543462233081464321"
+     }
+    ],
+    [
+     {
+      "id": "-8520142931155083517:6402875693772074051",
+      "name": "Museum of the Moving Image",
+      "note": "",
+      "address": "36-01 35th Ave, Queens, NY 11106",
+      "lat": 40.7563454,
+      "lng": -73.9239496,
+      "url": "https://maps.google.com/?cid=6402875693772074051"
+     }
+    ],
+    [
+     {
+      "id": "-8520146527858093861:-3063522939552349758",
+      "name": "Sweet Pickle Books",
+      "note": "",
+      "address": "47 Orchard St, New York, NY 10002",
+      "lat": 40.7164605,
+      "lng": -73.99120909999999,
+      "url": "https://maps.google.com/?cid=15383221134157201858"
+     }
+    ],
+    [
+     {
+      "id": "-8520149916463620783:-2364505046065691513",
+      "name": "The Noguchi Museum",
+      "note": "",
+      "address": "9-01 33rd Rd, Astoria, NY 11106",
+      "lat": 40.766883199999995,
+      "lng": -73.9380971,
+      "url": "https://maps.google.com/?cid=16082239027643860103"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "london",
+   "name": "London",
+   "country": "United Kingdom",
+   "groups": [
+    [
+     {
+      "id": "5221366629565833613:3795069470956933575",
+      "name": "AIRE Ancient Baths London",
+      "note": "",
+      "address": "2-3 Robert St, London WC2N 6BH, United Kingdom",
+      "lat": 51.5088854,
+      "lng": -0.12270199999999999,
+      "url": "https://maps.google.com/?cid=3795069470956933575"
+     },
+     {
+      "id": "5221366095992483631:-2371007534648646694",
+      "name": "London Graphic Centre",
+      "note": "",
+      "address": "16-18 Shelton St, London WC2H 9JL, United Kingdom",
+      "lat": 51.5133437,
+      "lng": -0.1260468,
+      "url": "https://maps.google.com/?cid=16075736539060904922"
+     },
+     {
+      "id": "5221366570347580169:3354768495479253778",
+      "name": "ONITSUKA TIGER",
+      "note": "",
+      "address": "14-16, 18 Neal St, London WC2H 9LY, United Kingdom",
+      "lat": 51.5138612,
+      "lng": -0.1248272,
+      "url": "https://maps.google.com/?cid=3354768495479253778"
+     }
+    ],
+    [
+     {
+      "id": "5221390553374474505:992587252968693748",
+      "name": "Abbey Road Pedestrian Crossing",
+      "note": "",
+      "address": "Abbey Rd., London NW8 9DD, United Kingdom",
+      "lat": 51.532055299999996,
+      "lng": -0.1773322,
+      "url": "https://maps.google.com/?cid=992587252968693748"
+     }
+    ],
+    [
+     {
+      "id": "5221365177496612167:8737179454834763156",
+      "name": "Lala Books",
+      "note": "Carries never too small magazine",
+      "address": "4a Grove Ln, London SE5 8SY, United Kingdom",
+      "lat": 51.473431999999995,
+      "lng": -0.09031199999999999,
+      "url": "https://maps.google.com/?cid=8737179454834763156"
+     }
+    ],
+    [
+     {
+      "id": "5221390893797652451:2136815799414946030",
+      "name": "magCulture",
+      "note": "Carries never too small magazine",
+      "address": "270 St John St, London EC1V 4PE, United Kingdom",
+      "lat": 51.5265931,
+      "lng": -0.10360459999999999,
+      "url": "https://maps.google.com/?cid=2136815799414946030"
+     }
+    ],
+    [
+     {
+      "id": "5221393359666617545:6576545590703238258",
+      "name": "Paradox Design + Coffee",
+      "note": "Carries never too small magazine",
+      "address": "Unit A, Market, Netil House, 13 - 23 Westgate St, London E8 3RL, United Kingdom",
+      "lat": 51.5375921,
+      "lng": -0.058737399999999995,
+      "url": "https://maps.google.com/?cid=6576545590703238258"
+     }
+    ],
+    [
+     {
+      "id": "5221378538907971831:-8849212381650116567",
+      "name": "Rococo News & Magazines",
+      "note": "Carries never too small magazine",
+      "address": "12 Elgin Cres, London W11 2HX, United Kingdom",
+      "lat": 51.5150714,
+      "lng": -0.2051982,
+      "url": "https://maps.google.com/?cid=9597531692059435049"
+     }
+    ],
+    [
+     {
+      "id": "5221390308932617243:4060306622413503729",
+      "name": "THE MONOCLE SHOP London",
+      "note": "",
+      "address": "34 Chiltern St, London W1U 7QH, United Kingdom",
+      "lat": 51.5190834,
+      "lng": -0.15481609999999998,
+      "url": "https://maps.google.com/?cid=4060306622413503729"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "taipei",
+   "name": "Taipei",
+   "country": "Taiwan",
+   "groups": [
+    [
+     {
+      "id": "3765763849196308761:6094350642063566500",
+      "name": "Beitou Park",
+      "note": "",
+      "address": "112, Taiwan, Taipei City, Beitou District, Guangming Rd, 中山路",
+      "lat": 25.1362727,
+      "lng": 121.5062638,
+      "url": "https://maps.google.com/?cid=6094350642063566500"
+     },
+     {
+      "id": "3765763838148656555:-1723237982076558569",
+      "name": "Thermal Valley",
+      "note": "",
+      "address": "Beitou District, Taipei City, Taiwan 112",
+      "lat": 25.137894,
+      "lng": 121.5118863,
+      "url": "https://maps.google.com/?cid=16723506091632993047"
+     },
+     {
+      "id": "3765763844205577333:-3261961543964595617",
+      "name": "VILLA 32",
+      "note": "",
+      "address": "No. 32號, Zhongshan Rd, Beitou District, Taipei City, Taiwan 112",
+      "lat": 25.137710199999997,
+      "lng": 121.51036979999999,
+      "url": "https://maps.google.com/?cid=15184782529744955999"
+     }
+    ],
+    [
+     {
+      "id": "3765758520997307507:-5406770459068743173",
+      "name": "Museum of Contemporary Art Taipei",
+      "note": "",
+      "address": "No. 39, Chang'an W Rd, Datong District, Taipei City, Taiwan 103",
+      "lat": 25.0508047,
+      "lng": 121.51897659999999,
+      "url": "https://maps.google.com/?cid=13039973614640808443"
+     },
+     {
+      "id": "3765758523835707163:7765491523230373203",
+      "name": "Ri Xing Type Foundry",
+      "note": "",
+      "address": "No. 13號, Lane 97, Taiyuan Rd, Datong District, Taipei City, Taiwan 103",
+      "lat": 25.0521778,
+      "lng": 121.51638059999999,
+      "url": "https://maps.google.com/?cid=7765491523230373203"
+     }
+    ],
+    [
+     {
+      "id": "3765760304094231337:-3022572468511796342",
+      "name": "44 South Military Village",
+      "note": "",
+      "address": "No. 52號, Songqin St, Xinyi District, Taipei City, Taiwan 110",
+      "lat": 25.0315454,
+      "lng": 121.5618806,
+      "url": "https://maps.google.com/?cid=15424171605197755274"
+     }
+    ],
+    [
+     {
+      "id": "3765758094080302573:-8481230002813154439",
+      "name": "MUJI Eslite Spectrum Ximen Store",
+      "note": "",
+      "address": "108, Taiwan, Taipei City, Wanhua District, Emei St, 52號B1",
+      "lat": 25.0437855,
+      "lng": 121.5054084,
+      "url": "https://maps.google.com/?cid=9965514070896397177"
+     }
+    ],
+    [
+     {
+      "id": "3765761606986779261:6732160267334584769",
+      "name": "National Palace Museum",
+      "note": "",
+      "address": "No. 221, Sec 2, Zhi Shan Rd, Shilin District, Taipei City, Taiwan 111",
+      "lat": 25.1023554,
+      "lng": 121.5484925,
+      "url": "https://maps.google.com/?cid=6732160267334584769"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "athens",
+   "name": "Athens",
+   "country": "Greece",
+   "groups": [
+    [
+     {
+      "id": "1486677269319524053:655765740646913414",
+      "name": "Anafiotika",
+      "note": "",
+      "address": "Athens, Greece",
+      "lat": 37.972381899999995,
+      "lng": 23.7281127,
+      "url": "https://maps.google.com/?cid=655765740646913414"
+     },
+     {
+      "id": "1486677282223801031:3785369494284438904",
+      "name": "Pnyx Monument",
+      "note": "",
+      "address": "Mouson 23, Athina 117 41, Greece",
+      "lat": 37.9714683,
+      "lng": 23.719269699999998,
+      "url": "https://maps.google.com/?cid=3785369494284438904"
+     },
+     {
+      "id": "1486677292300880355:3881864444547089561",
+      "name": "Thision Open Air Cinema",
+      "note": "",
+      "address": "",
+      "lat": 37.9726907,
+      "lng": 23.7204558,
+      "url": "https://maps.google.com/?cid=3881864444547089561"
+     },
+     {
+      "id": "1486677305742916737:-6453114134422155295",
+      "name": "Philopappos Hill",
+      "note": "",
+      "address": "Φυλής 215, Athina 117 41, Greece",
+      "lat": 37.9671194,
+      "lng": 23.7215752,
+      "url": "https://maps.google.com/?cid=11993629939287396321"
+     }
+    ],
+    [
+     {
+      "id": "1486677263637427837:7600582408529915194",
+      "name": "Lycabettus Hill Viewing Area",
+      "note": "",
+      "address": "Athens 114 71, Greece",
+      "lat": 37.9818752,
+      "lng": 23.7431244,
+      "url": "https://maps.google.com/?cid=7600582408529915194"
+     },
+     {
+      "id": "1486677402473776687:-179517184961028971",
+      "name": "ROMA 5 DESIGN",
+      "note": "",
+      "address": "Roma 8, Athina 106 73, Greece",
+      "lat": 37.9786425,
+      "lng": 23.7388959,
+      "url": "https://maps.google.com/?cid=18267226888748522645"
+     }
+    ],
+    [
+     {
+      "id": "1486677618710221409:-6392093589988528058",
+      "name": "Panathenaic Stadium",
+      "note": "",
+      "address": "Leof. Vasileos Konstantinou, Athina 116 35, Greece",
+      "lat": 37.9683342,
+      "lng": 23.7411118,
+      "url": "https://maps.google.com/?cid=12054650483721023558"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "lisbon",
+   "name": "Lisbon",
+   "country": "Portugal",
+   "groups": [
+    [
+     {
+      "id": "945416459406974027:-8685933826002195475",
+      "name": "Jerónimos Monastery",
+      "note": "",
+      "address": "Praça do Império 1400-206 Lisboa, Portugal",
+      "lat": 38.6978909,
+      "lng": -9.206703899999999,
+      "url": "https://maps.google.com/?cid=9760810247707356141"
+     },
+     {
+      "id": "945416461078673849:6959238605979615283",
+      "name": "Museu de Marinha",
+      "note": "",
+      "address": "Praça do Império, Santa Maria de Belém, 1400-206 Lisboa, Portugal",
+      "lat": 38.6969438,
+      "lng": -9.2091554,
+      "url": "https://maps.google.com/?cid=6959238605979615283"
+     },
+     {
+      "id": "945416461530275163:-6607635834128639303",
+      "name": "Museum of Contemporary Art – MAC/CCB",
+      "note": "",
+      "address": "Praça do Império, 1449-003 Lisboa, Portugal",
+      "lat": 38.6958741,
+      "lng": -9.2090914,
+      "url": "https://maps.google.com/?cid=11839108239580912313"
+     }
+    ],
+    [
+     {
+      "id": "943842219395911437:6246364905035839373",
+      "name": "Barbour Store Heritage & International",
+      "note": "",
+      "address": "95, R. Dom Pedro V 99, 1250-093 Lisboa, Portugal",
+      "lat": 38.7158246,
+      "lng": -9.146887699999999,
+      "url": "https://maps.google.com/?cid=6246364905035839373"
+     }
+    ],
+    [
+     {
+      "id": "943841730696662613:-4523061008477208656",
+      "name": "Centro de Arte Moderna Gulbenkian (CAM)",
+      "note": "",
+      "address": "Rua Marquês de Fronteira 2, 1050-078 Lisboa, Portugal",
+      "lat": 38.7357516,
+      "lng": -9.153741499999999,
+      "url": "https://maps.google.com/?cid=13923683065232342960"
+     }
+    ],
+    [
+     {
+      "id": "-5987287796498825461:8388343250844842052",
+      "name": "Good Company Books",
+      "note": "",
+      "address": "Av. Visc. de Valmor 2, 1000-291 Lisboa, Portugal",
+      "lat": 38.7391132,
+      "lng": -9.1426392,
+      "url": "https://maps.google.com/?cid=8388343250844842052"
+     }
+    ],
+    [
+     {
+      "id": "943840037585180681:-7476205835515666128",
+      "name": "Oceanário de Lisboa",
+      "note": "",
+      "address": "Esplanada Dom Carlos I s/nº, 1990-005 Lisboa, Portugal",
+      "lat": 38.7635435,
+      "lng": -9.0937415,
+      "url": "https://maps.google.com/?cid=10970538238193885488"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "san-francisco",
+   "name": "San Francisco",
+   "country": "United States",
+   "groups": [
+    [
+     {
+      "id": "-9185786950053570549:4188321086830457623",
+      "name": "Bay Wheels",
+      "note": "",
+      "address": "Irving St at 21st Ave, San Francisco, CA 94122",
+      "lat": 37.7635272,
+      "lng": -122.4794924,
+      "url": "https://maps.google.com/?cid=4188321086830457623"
+     },
+     {
+      "id": "-9185786985945005859:7844453237019388038",
+      "name": "Bay Wheels",
+      "note": "",
+      "address": "Funston Ave at Irving St, San Francisco, CA 94122",
+      "lat": 37.7639341,
+      "lng": -122.4706507,
+      "url": "https://maps.google.com/?cid=7844453237019388038"
+     }
+    ],
+    [
+     {
+      "id": "-9185794512647803029:-6561731577436375510",
+      "name": "Dyson Store San Francisco",
+      "note": "",
+      "address": "285 Geary St, San Francisco, CA 94102",
+      "lat": 37.7872787,
+      "lng": -122.40789439999999,
+      "url": "https://maps.google.com/?cid=11885012496273176106"
+     }
+    ],
+    [
+     {
+      "id": "0:1373068919175248026",
+      "name": "Fjord",
+      "note": "",
+      "address": "2320 Marinship Wy, Sausalito, CA 94965",
+      "lat": 37.866462999999996,
+      "lng": -122.4955686,
+      "url": "https://maps.google.com/?cid=1373068919175248026"
+     }
+    ],
+    [
+     {
+      "id": "-9182995852160631535:5999345540016448151",
+      "name": "J V Fitzgerald Marine Reserve",
+      "note": "",
+      "address": "",
+      "lat": 37.523765,
+      "lng": -122.5175189,
+      "url": "https://maps.google.com/?cid=5999345540016448151"
+     }
+    ],
+    [
+     {
+      "id": "-9185794530769525297:3756064469086683620",
+      "name": "Lost Coast Outfitters",
+      "note": "",
+      "address": "540 Jackson St, San Francisco, CA 94133",
+      "lat": 37.7964244,
+      "lng": -122.4041951,
+      "url": "https://maps.google.com/?cid=3756064469086683620"
+     }
+    ],
+    [
+     {
+      "id": "-9185794026005226533:6720619880247198404",
+      "name": "Thuma",
+      "note": "",
+      "address": "2197 Chestnut St, San Francisco, CA 94123",
+      "lat": 37.8003317,
+      "lng": -122.43935069999999,
+      "url": "https://maps.google.com/?cid=6720619880247198404"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "los-angeles",
+   "name": "Los Angeles",
+   "country": "United States",
+   "groups": [
+    [
+     {
+      "id": "-9168548027088036387:-4858888147633239023",
+      "name": "A+R",
+      "note": "",
+      "address": "777 S Alameda St Building 1318, #100, Los Angeles, CA 90021",
+      "lat": 34.035983099999996,
+      "lng": -118.24050129999999,
+      "url": "https://maps.google.com/?cid=13587855926076312593"
+     },
+     {
+      "id": "-9168546608486450875:-2084661406686424961",
+      "name": "KINTO STORE Los Angeles",
+      "note": "",
+      "address": "767 S Alameda St Suite 188 Building 2, Los Angeles, CA 90021",
+      "lat": 34.0348298,
+      "lng": -118.240693,
+      "url": "https://maps.google.com/?cid=16362082667023126655"
+     },
+     {
+      "id": "-9168547984143254399:7348648092776403166",
+      "name": "Smorgasburg (Los Angeles)",
+      "note": "",
+      "address": "777 S Alameda St, Los Angeles, CA 90021",
+      "lat": 34.0350178,
+      "lng": -118.2413309,
+      "url": "https://maps.google.com/?cid=7348648092776403166"
+     }
+    ],
+    [
+     {
+      "id": "-9168555635533424315:3625700016831702369",
+      "name": "Amoeba Music",
+      "note": "",
+      "address": "6200 Hollywood Blvd, Los Angeles, CA 90028",
+      "lat": 34.1015217,
+      "lng": -118.3250609,
+      "url": "https://maps.google.com/?cid=3625700016831702369"
+     }
+    ],
+    [
+     {
+      "id": "-9168546602295533131:2424678247926269990",
+      "name": "Lucas Museum of Narrative Art",
+      "note": "",
+      "address": "One Lucas Plaza, Los Angeles, CA 90037",
+      "lat": 34.0158254,
+      "lng": -118.290469,
+      "url": "https://maps.google.com/?cid=2424678247926269990"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "grand-turk",
+   "name": "Grand Turk",
+   "country": "Turks & Caicos Islands",
+   "groups": [
+    [
+     {
+      "id": "-8164226172155700669:8256640155888145316",
+      "name": "Boaby Rock Point - Snorkeling",
+      "note": "",
+      "address": "TKCA 1ZZ, Turks & Caicos Islands",
+      "lat": 21.4235546,
+      "lng": -71.14184709999999,
+      "url": "https://maps.google.com/?cid=8256640155888145316"
+     }
+    ],
+    [
+     {
+      "id": "-8164228976847143369:-7737494007411443543",
+      "name": "Gibbs Cay",
+      "note": "",
+      "address": "Gibbs Cay, TKCA 1ZZ, Turks & Caicos Islands",
+      "lat": 21.4410503,
+      "lng": -71.11297979999999,
+      "url": "https://maps.google.com/?cid=10709250066298108073"
+     }
+    ],
+    [
+     {
+      "id": "-8164228133079236385:2843336315485626236",
+      "name": "Governor’s Beach",
+      "note": "",
+      "address": "CVP2+H9, Cockburn Town TKCA 1ZZ, Turks & Caicos Islands",
+      "lat": 21.4365129,
+      "lng": -71.1498136,
+      "url": "https://maps.google.com/?cid=2843336315485626236"
+     }
+    ],
+    [
+     {
+      "id": "-8164228961944246727:-1142958779238996932",
+      "name": "Pillory Beach",
+      "note": "",
+      "address": "Cockburn Town, TKCA 1ZZ, Turks and Caicos, Cockburn Town TKCA 1ZZ, Turks & Caicos Islands",
+      "lat": 21.4805504,
+      "lng": -71.1486836,
+      "url": "https://maps.google.com/?cid=17303785294470554684"
+     }
+    ],
+    [
+     {
+      "id": "-8164228244078134983:7362290655997901127",
+      "name": "Turks and Caicos National Museum",
+      "note": "",
+      "address": "Front St, Cockburn Town TKCA 1ZZ, Turks & Caicos Islands",
+      "lat": 21.471682599999998,
+      "lng": -71.1475,
+      "url": "https://maps.google.com/?cid=7362290655997901127"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "copenhagen",
+   "name": "Copenhagen",
+   "country": "Denmark",
+   "groups": [
+    [
+     {
+      "id": "5067204048845973893:-3209372154511519889",
+      "name": "Danish Architecture Center",
+      "note": "Rec from coworker",
+      "address": "Bryghuspladsen 10, 1473 København, Denmark",
+      "lat": 55.6722883,
+      "lng": 12.578926599999999,
+      "url": "https://maps.google.com/?cid=15237371919198031727"
+     }
+    ],
+    [
+     {
+      "id": "5067203935899761713:-6393295867445751817",
+      "name": "Designmuseum Danmark",
+      "note": "Rec from coworker",
+      "address": "Bredgade 68, 1260 København, Denmark",
+      "lat": 55.6864299,
+      "lng": 12.5936135,
+      "url": "https://maps.google.com/?cid=12053448206263799799"
+     }
+    ],
+    [
+     {
+      "id": "5067203951752098727:-9100198467565107558",
+      "name": "KAI - vandkulturhuset på Papirøen",
+      "note": "",
+      "address": "Papirøen 47, 1436 København, Denmark",
+      "lat": 55.6796922,
+      "lng": 12.598111099999999,
+      "url": "https://maps.google.com/?cid=9346545606144444058"
+     }
+    ],
+    [
+     {
+      "id": "5067203048503884903:-4219939017167556408",
+      "name": "Nørrebro",
+      "note": "Rec from coworker",
+      "address": "Copenhagen, Denmark",
+      "lat": 55.694326999999994,
+      "lng": 12.5488425,
+      "url": "https://maps.google.com/?cid=14226805056541995208"
+     }
+    ],
+    [
+     {
+      "id": "5067203071293569267:3238658740783066115",
+      "name": "Østerbro",
+      "note": "Rec from coworker",
+      "address": "Copenhagen, Denmark",
+      "lat": 55.709129399999995,
+      "lng": 12.5774444,
+      "url": "https://maps.google.com/?cid=3238658740783066115"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "denver",
+   "name": "Denver",
+   "country": "United States",
+   "groups": [
+    [
+     {
+      "id": "-8688436814852326881:4802733497033393869",
+      "name": "Confluence Park",
+      "note": "",
+      "address": "2250 15th St, Denver, CO 80202",
+      "lat": 39.754653999999995,
+      "lng": -105.0073456,
+      "url": "https://maps.google.com/?cid=4802733497033393869"
+     }
+    ],
+    [
+     {
+      "id": "-8688435652792884917:1017725185512275040",
+      "name": "Kealoha's BBQ",
+      "note": "",
+      "address": "601 16th St Mall Space B, Denver, CO 80202",
+      "lat": 39.7448419,
+      "lng": -104.9913235,
+      "url": "https://maps.google.com/?cid=1017725185512275040"
+     }
+    ],
+    [
+     {
+      "id": "-8688436365936128595:660192235375939501",
+      "name": "Meow Wolf Denver's Convergence Station",
+      "note": "",
+      "address": "1338 1st St, Denver, CO 80204",
+      "lat": 39.7408092,
+      "lng": -105.01565389999999,
+      "url": "https://maps.google.com/?cid=660192235375939501"
+     }
+    ],
+    [
+     {
+      "id": "-8688436526811806561:-7590735736751082835",
+      "name": "River North Art District",
+      "note": "",
+      "address": "Denver, CO",
+      "lat": 39.7665608,
+      "lng": -104.98366809999999,
+      "url": "https://maps.google.com/?cid=10856008336958468781"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "west-maui",
+   "name": "West Maui",
+   "country": "United States",
+   "groups": [
+    [
+     {
+      "id": "8742941839504559319:3560003773155763646",
+      "name": "Island Press Coffee",
+      "note": "",
+      "address": "2580 Kekaa Dr STE 104, Lahaina, HI 96761",
+      "lat": 20.9256065,
+      "lng": -156.6905123,
+      "url": "https://maps.google.com/?cid=3560003773155763646"
+     },
+     {
+      "id": "8742941846842238759:7477669657635159492",
+      "name": "Royal Lahaina Resort & Bungalows",
+      "note": "",
+      "address": "2780 Kekaa Dr, Lahaina, HI 96761",
+      "lat": 20.9317366,
+      "lng": -156.69235369999998,
+      "url": "https://maps.google.com/?cid=7477669657635159492"
+     }
+    ],
+    [
+     {
+      "id": "9127342568836903015:6960696497626247356",
+      "name": "Montage Kapalua Bay",
+      "note": "",
+      "address": "1 Bay Dr, Lahaina, HI 96761",
+      "lat": 21.001584899999997,
+      "lng": -156.66450899999998,
+      "url": "https://maps.google.com/?cid=6960696497626247356"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "doha",
+   "name": "Doha",
+   "country": "Qatar",
+   "groups": [
+    [
+     {
+      "id": "4487209280256671997:-4214892389555833772",
+      "name": "MIA Park",
+      "note": "",
+      "address": "Doha, Qatar",
+      "lat": 25.2951703,
+      "lng": 51.5435958,
+      "url": "https://maps.google.com/?cid=14231851684153717844"
+     },
+     {
+      "id": "4487209308379697805:8477200242049734269",
+      "name": "Museum of Islamic Art",
+      "note": "",
+      "address": "Doha, Qatar",
+      "lat": 25.2953759,
+      "lng": 51.5394407,
+      "url": "https://maps.google.com/?cid=8477200242049734269"
+     }
+    ],
+    [
+     {
+      "id": "4487234167131263753:5705645223082685695",
+      "name": "Lawh Wa Qalam: M. F. Husain Museum",
+      "note": "",
+      "address": "Ghazal Al Shagab St, Ar-Rayyan, Qatar",
+      "lat": 25.3094333,
+      "lng": 51.4318655,
+      "url": "https://maps.google.com/?cid=5705645223082685695"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "miami",
+   "name": "Miami",
+   "country": "United States",
+   "groups": [
+    [
+     {
+      "id": "-8585636226432813553:7475305563865213556",
+      "name": "Aesop Design District",
+      "note": "",
+      "address": "",
+      "lat": 25.8137951,
+      "lng": -80.1920071,
+      "url": "https://maps.google.com/?cid=7475305563865213556"
+     },
+     {
+      "id": "-8585635926780682959:1860271921810038756",
+      "name": "BIRKENSTOCK Miami",
+      "note": "",
+      "address": "",
+      "lat": 25.8136782,
+      "lng": -80.1931513,
+      "url": "https://maps.google.com/?cid=1860271921810038756"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "barcelona",
+   "name": "Barcelona",
+   "country": "Spain",
+   "groups": [
+    [
+     {
+      "id": "1343377775917387657:3006268987946349628",
+      "name": "Llibreria Rodés",
+      "note": "",
+      "address": "Carrer dels Banys Nous, 8, Ciutat Vella, 08002 Barcelona, Spain",
+      "lat": 41.3821941,
+      "lng": 2.1751555,
+      "url": "https://maps.google.com/?cid=3006268987946349628"
+     }
+    ],
+    [
+     {
+      "id": "1343376989094064439:905045992266003156",
+      "name": "Montjuïc Castle",
+      "note": "",
+      "address": "Ctra. de Montjuïc, 66, Sants-Montjuïc, 08038 Barcelona, Spain",
+      "lat": 41.362959,
+      "lng": 2.1650636,
+      "url": "https://maps.google.com/?cid=905045992266003156"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "naoshima",
+   "name": "Naoshima",
+   "country": "Japan",
+   "groups": [
+    [
+     {
+      "id": "3842676794468917691:-1131522891317261947",
+      "name": "Benesse House Museum",
+      "note": "CW&T rec",
+      "address": "",
+      "lat": 34.445223299999995,
+      "lng": 133.990853,
+      "url": "https://maps.google.com/?cid=17315221182392289669"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "cartagena",
+   "name": "Cartagena",
+   "country": "Colombia",
+   "groups": [
+    [
+     {
+      "id": "-8145270513665341423:-4833250814200883780",
+      "name": "Casa del Arzobispado",
+      "note": "",
+      "address": "Cra. 5 #34-52, Centro Historico, Cartagena de Indias, Bolívar, Colombia",
+      "lat": 10.4239769,
+      "lng": -75.5504404,
+      "url": "https://maps.google.com/?cid=13613493259508667836"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "santa-rosa",
+   "name": "Santa Rosa",
+   "country": "United States",
+   "groups": [
+    [
+     {
+      "id": "-9186155328701635281:-3140453999796785799",
+      "name": "Charles M. Schulz Museum and Research Center",
+      "note": "",
+      "address": "2301 Hardies Ln, Santa Rosa, CA 95403",
+      "lat": 38.46037,
+      "lng": -122.7359139,
+      "url": "https://maps.google.com/?cid=15306290073912765817"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "bressanone",
+   "name": "Bressanone",
+   "country": "Italy",
+   "groups": [
+    [
+     {
+      "id": "5149884388504451411:3438911267233494057",
+      "name": "Forestis Dolomites",
+      "note": "",
+      "address": "Palmschoß 22, 39042 Bressanone BZ, Italy",
+      "lat": 46.675755699999996,
+      "lng": 11.7100308,
+      "url": "https://maps.google.com/?cid=3438911267233494057"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "haiku",
+   "name": "Haiku",
+   "country": "United States",
+   "groups": [
+    [
+     {
+      "id": "9127446800627023503:-4090656246825066708",
+      "name": "Haiku Mill",
+      "note": "",
+      "address": "250 Haiku Rd, Haiku, HI 96708",
+      "lat": 20.9257678,
+      "lng": -156.329071,
+      "url": "https://maps.google.com/?cid=14356087826884484908"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "brussels",
+   "name": "Brussels",
+   "country": "Belgium",
+   "groups": [
+    [
+     {
+      "id": "5170552892941671579:2533060129707738233",
+      "name": "Hergé Museum",
+      "note": "",
+      "address": "Rue du Labrador 26, 1348 Ottignies-Louvain-la-Neuve, Belgium",
+      "lat": 50.6712067,
+      "lng": 4.6130189999999995,
+      "url": "https://maps.google.com/?cid=2533060129707738233"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "kalampaka",
+   "name": "Kalampáka",
+   "country": "Greece",
+   "groups": [
+    [
+     {
+      "id": "1394162803542228793:8153676780058456831",
+      "name": "Meteora",
+      "note": "",
+      "address": "Kalabaka 422 00, Greece",
+      "lat": 39.7217044,
+      "lng": 21.6305896,
+      "url": "https://maps.google.com/?cid=8153676780058456831"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "katerini",
+   "name": "Kateríni",
+   "country": "Greece",
+   "groups": [
+    [
+     {
+      "id": "1393885989556765265:-1911251429528354932",
+      "name": "Mount Olympus",
+      "note": "",
+      "address": "Olympos 402 00, Greece",
+      "lat": 40.083363,
+      "lng": 22.3499207,
+      "url": "https://maps.google.com/?cid=16535492644181196684"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "la-fortuna",
+   "name": "La Fortuna",
+   "country": "Costa Rica",
+   "groups": [
+    [
+     {
+      "id": "-8097459067065077507:4376473874990424726",
+      "name": "Nayara Tented Camp",
+      "note": "",
+      "address": "de, Arenal Volcano National Park, 702 Road, Provincia de Alajuela, La Fortuna, 21007, Costa Rica",
+      "lat": 10.5051463,
+      "lng": -84.68879539999999,
+      "url": "https://maps.google.com/?cid=4376473874990424726"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "utrecht",
+   "name": "Utrecht",
+   "country": "Netherlands",
+   "groups": [
+    [
+     {
+      "id": "5171943892709956183:3510710638413360291",
+      "name": "The Apple Museum",
+      "note": "",
+      "address": "Proostwetering 5d, 3543 AB Utrecht, Netherlands",
+      "lat": 52.108398799999996,
+      "lng": 5.0528178,
+      "url": "https://maps.google.com/?cid=3510710638413360291"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "malibu",
+   "name": "Malibu",
+   "country": "United States",
+   "groups": [
+    [
+     {
+      "id": "-9158000907667997333:8475247238130149058",
+      "name": "The Ranch Malibu",
+      "note": "",
+      "address": "12220 Cotharin Rd, Malibu, CA 90265",
+      "lat": 34.091707299999996,
+      "lng": -118.9513903,
+      "url": "https://maps.google.com/?cid=8475247238130149058"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "nagoya",
+   "name": "Nagoya",
+   "country": "Japan",
+   "groups": [
+    [
+     {
+      "id": "6918503829860253695:-6641604704467724501",
+      "name": "Toyota Commemorative Museum of Industry and Technology",
+      "note": "",
+      "address": "",
+      "lat": 35.182564,
+      "lng": 136.87598459999998,
+      "url": "https://maps.google.com/?cid=11805139369241827115"
+     }
+    ]
+   ]
+  }
+ ]
+}

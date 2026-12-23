@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>travel plans</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='8' fill='%23f8d259'/%3E%3Ccircle cx='8' cy='8' r='3' fill='%233a2419'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside>
+  <header>
+    <h1 id="title">travel plans</h1>
+    <p id="summary"></p>
+  </header>
+  <input id="search" type="search" placeholder="Search places" aria-label="Search places" autocomplete="off">
+  <nav id="list" aria-label="Places"></nav>
+  <footer><a id="source" target="_blank" rel="noopener">Open the Google Maps list</a></footer>
+</aside>
+<main>
+  <div id="map"></div>
+  <button id="world" type="button" hidden>All cities</button>
+  <p id="legend" hidden><i></i><span></span></p>
+</main>
+<script src="vendor/maplibre-gl.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

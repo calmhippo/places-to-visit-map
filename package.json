@@ -1,0 +1,16 @@
+{
+  "name": "places-to-visit-map",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "test": "node --test",
+    "dev": "python3 -m http.server 4173 -d site"
+  },
+  "dependencies": {
+    "all-the-cities": "3.1.0"
+  }
+}

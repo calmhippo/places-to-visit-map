@@ -1,0 +1,38 @@
+name: Sync list and deploy
+on:
+  push: { branches: [main] }
+  schedule: [{ cron: '17 * * * *' }]
+  workflow_dispatch:
+permissions: { contents: write, pages: write, id-token: write, actions: write }
+concurrency: { group: deploy, cancel-in-progress: false }
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: '${{ steps.pages.outputs.page_url }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - run: npm test
+      - name: Sync from Google Maps
+        id: sync
+        continue-on-error: true # still publish the last good data
+        run: npm run sync
+      - name: Save changes
+        run: |
+          git add site/data
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update places' && git push
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: site }
+      - uses: actions/deploy-pages@v4
+        id: pages
+      - name: Keep the schedule active
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh workflow enable update.yml -R "$GITHUB_REPOSITORY" || true
+      - name: Report a failed sync
+        if: steps.sync.outcome == 'failure'
+        run: echo '::error::Could not read the Google Maps list; site shows the last good copy' && exit 1

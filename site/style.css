@@ -1,0 +1,64 @@
+@font-face { font-family: Figtree; src: url(vendor/figtree-latin-ext-wght-normal.woff2); font-weight: 300 900; unicode-range: U+0100-02FF, U+1E00-1EFF; }
+@font-face { font-family: Figtree; src: url(vendor/figtree-latin-wght-normal.woff2); font-weight: 300 900; unicode-range: U+0000-00FF, U+2000-206F, U+2122; }
+:root { --ink: #1c1410; --soft: #6b5d53; --rule: #1c1410; --hair: #e2dad0; --paper: #fff; --sun: #f8d259; }
+* { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+body { display: grid; grid-template-columns: 380px 1fr; height: 100dvh; color: var(--ink); background: var(--paper); font: 400 16px/1.35 Figtree, Helvetica, sans-serif; }
+button, input { font: inherit; color: inherit; border-radius: 0; }
+button { cursor: pointer; }
+a { color: inherit; text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+
+aside { display: flex; flex-direction: column; min-height: 0; border-right: 1px solid var(--rule); }
+header { padding: 20px 24px 22px; background: var(--sun); }
+h1 { font-size: 46px; font-weight: 500; line-height: 1; letter-spacing: -.045em; text-transform: lowercase; }
+#summary { margin-top: 10px; font-weight: 500; }
+#search { width: 100%; padding: 14px 24px; border: 0; border-block: 1px solid var(--rule); background: none; appearance: none; }
+#search::placeholder { color: var(--soft); }
+#list { flex: 1; overflow-y: auto; overscroll-behavior: contain; }
+footer { padding: 12px 24px; border-top: 1px solid var(--rule); font-size: 14px; }
+
+.area { display: flex; align-items: baseline; gap: 10px; width: 100%; padding: 11px 24px; border: 0; border-bottom: 1px solid var(--hair); background: none; text-align: left; }
+.area b { font-size: 24px; font-weight: 500; letter-spacing: -.035em; text-transform: lowercase; line-height: 1.15; }
+.area small { color: var(--soft); font-size: 14px; }
+.area span { margin-left: auto; font-weight: 500; font-variant-numeric: tabular-nums; }
+.area:hover { background: #faf6ef; }
+.area[aria-expanded=true] { position: sticky; top: 0; z-index: 1; background: var(--ink); color: #fff; }
+.area[aria-expanded=true] small { color: #d6cbc1; }
+
+.near { border-bottom: 1px solid var(--hair); }
+.near > button { display: block; width: 100%; padding: 10px 24px 4px; border: 0; background: none; text-align: left; font-size: 14px; color: var(--soft); }
+.near > button::before { content: ''; display: inline-block; width: 11px; height: 11px; margin-right: 8px; border-radius: 50%; background: var(--sun); vertical-align: -1px; }
+.near > button:hover { color: var(--ink); text-decoration: underline; }
+.place { padding: 8px 24px; }
+.place > button { display: block; width: 100%; padding: 0; border: 0; background: none; text-align: left; font-weight: 500; }
+.place > button:hover { text-decoration: underline; text-underline-offset: 3px; }
+.place p { color: var(--soft); font-size: 14px; margin-top: 2px; }
+.place a { display: none; margin-top: 6px; font-size: 14px; }
+.place.on { background: var(--sun); }
+.place.on p { color: var(--ink); }
+.place.on a { display: inline-block; }
+.none { padding: 20px 24px; color: var(--soft); }
+
+main { position: relative; min-width: 0; min-height: 0; }
+#map { position: absolute; inset: 0; background: #f3eee6; }
+#world, #legend { position: absolute; left: 16px; background: var(--paper); border: 1px solid var(--rule); font-size: 14px; font-weight: 500; }
+#world { top: 16px; padding: 9px 16px; }
+#world:hover { background: var(--sun); }
+#legend { bottom: 16px; padding: 7px 12px; display: flex; align-items: center; gap: 8px; }
+#legend i { width: 14px; height: 14px; border-radius: 50%; background: #f9dd84; }
+.maplibregl-ctrl-group { border-radius: 0 !important; box-shadow: none !important; border: 1px solid var(--rule); }
+.maplibregl-ctrl-attrib { font-family: Figtree, sans-serif; }
+
+@media (max-width: 760px) {
+  body { grid-template: 52dvh minmax(0, 1fr) / 1fr; }
+  main { order: -1; }
+  #legend { bottom: 44px; }
+  aside { border-right: 0; border-top: 1px solid var(--rule); }
+  header { display: flex; align-items: baseline; gap: 12px; padding: 12px 18px; }
+  h1 { font-size: 28px; white-space: nowrap; }
+  #summary { margin: 0 0 0 auto; font-size: 14px; }
+  #search { font-size: 16px; padding: 11px 18px; }
+  .area, .place, .near > button, footer { padding-left: 18px; padding-right: 18px; }
+}
+@media (prefers-reduced-motion: no-preference) { button { transition: background .15s; } }
