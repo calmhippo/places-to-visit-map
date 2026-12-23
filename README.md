@@ -35,4 +35,7 @@ Settings > Pages > Source: **GitHub Actions**. Then run the workflow once.
 
 Link straight to a city with `#tokyo`, `#new-york` and so on.
 
+The page asks for the visitor's location. If they are within 50 km of a saved place it opens there;
+otherwise it opens on the world view. City links always open that city.
+
 Map data: OpenStreetMap, served by OpenFreeMap. Font: Figtree.

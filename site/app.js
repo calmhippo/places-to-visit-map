@@ -95,6 +95,7 @@ map.on('load', () => {
   click(['areas', 'area-names'], p => go(p.id));
   map.on('zoom', chrome);
   route(false);
+  if (!location.hash) locate(true);
 });
 
 const chrome = () => {
@@ -109,6 +110,63 @@ const select = p => {
   selected = p;
   map.setFilter('selected', ['==', ['get', 'id'], p?.id ?? '']);
 };
+
+/* ---------- your location (not stored or sent by this site) ---------- */
+const NEAR = 50000; // metres; further than this from every place, opening the page keeps the world view
+let me = null, dot = null, watching = null, touched = false;
+map.on('movestart', e => { if (e.originalEvent) touched = true; });
+$('list').addEventListener('click', () => { touched = true; });
+
+const away = p => new maplibregl.LngLat(p.lng, p.lat).distanceTo(new maplibregl.LngLat(me.lng, me.lat));
+function showMe(pos) {
+  me = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+  dot ??= new maplibregl.Marker({ element: el('div', 'maplibregl-user-location-dot') });
+  dot.setLngLat([me.lng, me.lat]).addTo(map);
+}
+function goToMe(opening) {
+  const near = places.map(p => ({ p, d: away(p) })).filter(x => x.d < NEAR).sort((a, b) => a.d - b.d).slice(0, 3);
+  if (opening && !near.length) return;
+  select(null);
+  area = near[0]?.p.area ?? null;
+  history.replaceState(null, '', location.pathname + location.search);
+  render();
+  $('list').querySelector('[aria-expanded=true]')?.scrollIntoView({ block: 'start' });
+  // Keep you in the middle, zoomed out just enough to show the nearest places.
+  if (near.length) fit([me, ...near.flatMap(({ p }) => [p, { lat: 2 * me.lat - p.lat, lng: 2 * me.lng - p.lng }])]);
+  else map.easeTo({ center: [me.lng, me.lat], zoom: 12, animate: !calm.matches });
+}
+let noticeTimer;
+function notice(text) {
+  $('notice').textContent = text;
+  $('notice').hidden = false;
+  clearTimeout(noticeTimer);
+  noticeTimer = setTimeout(() => { $('notice').hidden = true; }, 5000);
+}
+function locate(opening = false) {
+  if (!navigator.geolocation) { if (!opening) notice('This browser can’t share your location.'); return; }
+  if (me && !opening) return goToMe(false);
+  navigator.geolocation.getCurrentPosition(pos => {
+    showMe(pos);
+    if (!opening || (!touched && !location.hash)) goToMe(opening);
+    watching ??= navigator.geolocation.watchPosition(showMe, () => {}, { enableHighAccuracy: true });
+  }, err => {
+    if (!opening) notice(err.code === 1 ? 'Location is turned off for this site.' : 'Couldn’t find your location.');
+  }, { enableHighAccuracy: !opening, timeout: 15000, maximumAge: 60000 });
+}
+map.addControl({
+  onAdd() {
+    const box = el('div', 'maplibregl-ctrl maplibregl-ctrl-group');
+    const b = el('button', 'maplibregl-ctrl-geolocate');
+    b.type = 'button';
+    b.title = 'Show my location';
+    b.setAttribute('aria-label', b.title);
+    b.append(el('span', 'maplibregl-ctrl-icon'));
+    b.onclick = () => locate();
+    box.append(b);
+    return this.box = box;
+  },
+  onRemove() { this.box.remove(); },
+}, 'top-right');
 
 /* ---------- navigation ---------- */
 function go(id) {
