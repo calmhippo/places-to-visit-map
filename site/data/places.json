@@ -101,6 +101,62 @@
     ],
     [
      {
+      "id": "6924439171013348237:4586575570870930948",
+      "name": "BIG LOVE Records",
+      "note": "Claude rec. vinyl and beer",
+      "address": "Japan, 〒150-0001 Tokyo, Shibuya, Jingumae, 2 Chome−31−3",
+      "lat": 35.6733514,
+      "lng": 139.70923109999998,
+      "url": "https://maps.google.com/?cid=4586575570870930948"
+     },
+     {
+      "id": "6924439062991958457:-1960080528226928350",
+      "name": "GYRE",
+      "note": "CW&T rec",
+      "address": "",
+      "lat": 35.6673861,
+      "lng": 139.70691109999999,
+      "url": "https://maps.google.com/?cid=16486663545482623266"
+     },
+     {
+      "id": "6924439061377445765:-6793780403344719384",
+      "name": "Snoopy Town",
+      "note": "",
+      "address": "Japan, 〒150-0001 Tokyo, Shibuya, Jingumae, 6 Chome−1−9 キデイランド原宿店 B1F",
+      "lat": 35.667713899999995,
+      "lng": 139.7066139,
+      "url": "https://maps.google.com/?cid=11652963670364832232"
+     },
+     {
+      "id": "6924439063299183235:-3699570632704627965",
+      "name": "Snow Peak Omotesando",
+      "note": "",
+      "address": "6 Chome-2-6 Jingumae, Shibuya, Tokyo 150-0001, Japan",
+      "lat": 35.6675904,
+      "lng": 139.7059739,
+      "url": "https://maps.google.com/?cid=14747173441004923651"
+     },
+     {
+      "id": "6924439075332360715:837502107716344185",
+      "name": "Utrecht",
+      "note": "Claude rec",
+      "address": "Japan, 〒150-0001 Tokyo, Shibuya, Jingumae, 5 Chome−36−6 ケーリーマンション",
+      "lat": 35.6642639,
+      "lng": 139.7059777,
+      "url": "https://maps.google.com/?cid=837502107716344185"
+     },
+     {
+      "id": "6924437638515374455:3930316410239741589",
+      "name": "d47 Museum",
+      "note": "CW&T rec",
+      "address": "",
+      "lat": 35.6591041,
+      "lng": 139.703742,
+      "url": "https://maps.google.com/?cid=3930316410239741589"
+     }
+    ],
+    [
+     {
       "id": "6924439295980827515:-7767983039995943776",
       "name": "Disk Union Shinjuku Second Hand Record Store",
       "note": "",
@@ -139,6 +195,35 @@
     ],
     [
      {
+      "id": "6924438234175715361:-1953473286792773384",
+      "name": "BEAMS ROPPONGI HILLS",
+      "note": "carries CW&T goods",
+      "address": "",
+      "lat": 35.660452299999996,
+      "lng": 139.7292314,
+      "url": "https://maps.google.com/?cid=16493270786916778232"
+     },
+     {
+      "id": "6924437929419268711:4486505173830218704",
+      "name": "Japan Industrial Design Association / JIDA",
+      "note": "",
+      "address": "Japan, 〒106-0032 Tokyo, Minato City, Roppongi, 5 Chome−17−1 AXISビル 4F",
+      "lat": 35.6613221,
+      "lng": 139.73653199999998,
+      "url": "https://maps.google.com/?cid=4486505173830218704"
+     },
+     {
+      "id": "6924437929418211867:-7392509292739854894",
+      "name": "Living Motif",
+      "note": "Claude rec",
+      "address": "Japan, 〒106-0032 Tokyo, Minato City, Roppongi, 5 Chome−17−17-1 ＡＸＩＳビル",
+      "lat": 35.661421,
+      "lng": 139.7366193,
+      "url": "https://maps.google.com/?cid=11054234780969696722"
+     }
+    ],
+    [
+     {
       "id": "6924438485963897651:2542779958082201348",
       "name": "BicCamera AKIBA",
       "note": "",
@@ -164,35 +249,6 @@
       "lat": 35.7064711,
       "lng": 139.7737885,
       "url": "https://maps.google.com/?cid=17245256251592542764"
-     }
-    ],
-    [
-     {
-      "id": "6924439062991958457:-1960080528226928350",
-      "name": "GYRE",
-      "note": "CW&T rec",
-      "address": "",
-      "lat": 35.6673861,
-      "lng": 139.70691109999999,
-      "url": "https://maps.google.com/?cid=16486663545482623266"
-     },
-     {
-      "id": "6924439061377445765:-6793780403344719384",
-      "name": "Snoopy Town",
-      "note": "",
-      "address": "Japan, 〒150-0001 Tokyo, Shibuya, Jingumae, 6 Chome−1−9 キデイランド原宿店 B1F",
-      "lat": 35.667713899999995,
-      "lng": 139.7066139,
-      "url": "https://maps.google.com/?cid=11652963670364832232"
-     },
-     {
-      "id": "6924439063299183235:-3699570632704627965",
-      "name": "Snow Peak Omotesando",
-      "note": "",
-      "address": "6 Chome-2-6 Jingumae, Shibuya, Tokyo 150-0001, Japan",
-      "lat": 35.6675904,
-      "lng": 139.7059739,
-      "url": "https://maps.google.com/?cid=14747173441004923651"
      }
     ],
     [
@@ -246,26 +302,6 @@
     ],
     [
      {
-      "id": "6924438234175715361:-1953473286792773384",
-      "name": "BEAMS ROPPONGI HILLS",
-      "note": "carries CW&T goods",
-      "address": "",
-      "lat": 35.660452299999996,
-      "lng": 139.7292314,
-      "url": "https://maps.google.com/?cid=16493270786916778232"
-     },
-     {
-      "id": "6924437929419268711:4486505173830218704",
-      "name": "Japan Industrial Design Association / JIDA",
-      "note": "",
-      "address": "Japan, 〒106-0032 Tokyo, Minato City, Roppongi, 5 Chome−17−1 AXISビル 4F",
-      "lat": 35.6613221,
-      "lng": 139.73653199999998,
-      "url": "https://maps.google.com/?cid=4486505173830218704"
-     }
-    ],
-    [
-     {
       "id": "6924546411014734597:8578428730799543777",
       "name": "Kichijōji",
       "note": "Supposedly cool neighborhood ",
@@ -286,6 +322,26 @@
     ],
     [
      {
+      "id": "6924440404797997529:-2182731719399092964",
+      "name": "STUDIO MULE",
+      "note": "Claude rec, natural wine and vinyl",
+      "address": "Japan, 〒150-0047 Tokyo, Shibuya, Kamiyamacho, 16−4 ヴィラメトロポリス 3F",
+      "lat": 35.6631828,
+      "lng": 139.694061,
+      "url": "https://maps.google.com/?cid=16264012354310458652"
+     },
+     {
+      "id": "6924440258161748533:-3844713692462757596",
+      "name": "style department",
+      "note": "CW&T rec",
+      "address": "",
+      "lat": 35.664296799999995,
+      "lng": 139.6934571,
+      "url": "https://maps.google.com/?cid=14602030381246794020"
+     }
+    ],
+    [
+     {
       "id": "6924439853242745659:-5143957580560216428",
       "name": "Coconuts Disk Ikebukuro",
       "note": "",
@@ -293,6 +349,17 @@
       "lat": 35.7304843,
       "lng": 139.7062647,
       "url": "https://maps.google.com/?cid=13302786493149335188"
+     }
+    ],
+    [
+     {
+      "id": "6924551047231534069:6653850366453683501",
+      "name": "cotogoto",
+      "note": "Claude rec",
+      "address": "Japan, 〒166-0003 Tokyo, Suginami City, Koenjiminami, 4 Chome−27−17 恒陽サンクレスト高円寺 2階",
+      "lat": 35.7041264,
+      "lng": 139.6501562,
+      "url": "https://maps.google.com/?cid=6653850366453683501"
      }
     ],
     [
@@ -308,13 +375,13 @@
     ],
     [
      {
-      "id": "6924437638515374455:3930316410239741589",
-      "name": "d47 Museum",
-      "note": "CW&T rec",
-      "address": "",
-      "lat": 35.6591041,
-      "lng": 139.703742,
-      "url": "https://maps.google.com/?cid=3930316410239741589"
+      "id": "6924442351566372275:4490303138371859698",
+      "name": "Leaves Coffee Roasters",
+      "note": "Claude rec",
+      "address": "1 Chome-8-8 Honjo, Sumida City, Tokyo 130-0004, Japan",
+      "lat": 35.702708099999995,
+      "lng": 139.7978324,
+      "url": "https://maps.google.com/?cid=4490303138371859698"
      }
     ],
     [
@@ -374,13 +441,13 @@
     ],
     [
      {
-      "id": "6924440258161748533:-3844713692462757596",
-      "name": "style department",
-      "note": "CW&T rec",
-      "address": "",
-      "lat": 35.664296799999995,
-      "lng": 139.6934571,
-      "url": "https://maps.google.com/?cid=14602030381246794020"
+      "id": "6924441359396232409:831361422854087564",
+      "name": "SyuRo",
+      "note": "Claude rec",
+      "address": "1 Chome-16-5 Torigoe, Taito City, Tokyo 111-0054, Japan",
+      "lat": 35.7027928,
+      "lng": 139.7839792,
+      "url": "https://maps.google.com/?cid=831361422854087564"
      }
     ]
    ]
