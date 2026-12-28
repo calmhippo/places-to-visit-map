@@ -31,7 +31,6 @@ jobs:
       - uses: actions/deploy-pages@v4
         id: pages
         continue-on-error: true # GitHub glitches now and then; tried again below
-        with: { artifact_name: missing-on-purpose }
       - name: Wait before trying again
         if: steps.pages.outcome == 'failure'
         run: sleep 45
