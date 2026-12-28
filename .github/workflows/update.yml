@@ -8,7 +8,7 @@ concurrency: { group: deploy, cancel-in-progress: false }
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    environment: { name: github-pages, url: '${{ steps.pages.outputs.page_url }}' }
+    environment: { name: github-pages, url: '${{ steps.pages.outputs.page_url || steps.retry.outputs.page_url }}' }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -30,6 +30,18 @@ jobs:
         with: { path: site }
       - uses: actions/deploy-pages@v4
         id: pages
+        continue-on-error: true # GitHub glitches now and then; tried again below
+        with: { artifact_name: missing-on-purpose }
+      - name: Wait before trying again
+        if: steps.pages.outcome == 'failure'
+        run: sleep 45
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.pages.outcome == 'failure'
+        with: { path: site, name: github-pages-retry }
+      - uses: actions/deploy-pages@v4
+        id: retry
+        if: steps.pages.outcome == 'failure'
+        with: { artifact_name: github-pages-retry }
       - name: Keep the schedule active
         env: { GH_TOKEN: '${{ github.token }}' }
         run: gh workflow enable update.yml -R "$GITHUB_REPOSITORY" || true
