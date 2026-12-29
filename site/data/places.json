@@ -157,6 +157,44 @@
     ],
     [
      {
+      "id": "6924437805581238615:-95368705315238182",
+      "name": "21_21 Design Sight",
+      "note": "",
+      "address": "Japan, 〒107-0052 Tokyo, Minato City, Akasaka, 9 Chome−7−6 東京ミッドタウン ミッドタウン・ガーデン",
+      "lat": 35.667524799999995,
+      "lng": 139.7305214,
+      "url": "https://maps.google.com/?cid=18351375368394313434"
+     },
+     {
+      "id": "6924438234175715361:-1953473286792773384",
+      "name": "BEAMS ROPPONGI HILLS",
+      "note": "carries CW&T goods",
+      "address": "",
+      "lat": 35.660452299999996,
+      "lng": 139.7292314,
+      "url": "https://maps.google.com/?cid=16493270786916778232"
+     },
+     {
+      "id": "6924437929419268711:4486505173830218704",
+      "name": "Japan Industrial Design Association / JIDA",
+      "note": "",
+      "address": "Japan, 〒106-0032 Tokyo, Minato City, Roppongi, 5 Chome−17−1 AXISビル 4F",
+      "lat": 35.6613221,
+      "lng": 139.73653199999998,
+      "url": "https://maps.google.com/?cid=4486505173830218704"
+     },
+     {
+      "id": "6924437929418211867:-7392509292739854894",
+      "name": "Living Motif",
+      "note": "Claude rec",
+      "address": "Japan, 〒106-0032 Tokyo, Minato City, Roppongi, 5 Chome−17−17-1 ＡＸＩＳビル",
+      "lat": 35.661421,
+      "lng": 139.7366193,
+      "url": "https://maps.google.com/?cid=11054234780969696722"
+     }
+    ],
+    [
+     {
       "id": "6924439295980827515:-7767983039995943776",
       "name": "Disk Union Shinjuku Second Hand Record Store",
       "note": "",
@@ -191,35 +229,6 @@
       "lat": 35.689859999999996,
       "lng": 139.7015879,
       "url": "https://maps.google.com/?cid=8074683725971574277"
-     }
-    ],
-    [
-     {
-      "id": "6924438234175715361:-1953473286792773384",
-      "name": "BEAMS ROPPONGI HILLS",
-      "note": "carries CW&T goods",
-      "address": "",
-      "lat": 35.660452299999996,
-      "lng": 139.7292314,
-      "url": "https://maps.google.com/?cid=16493270786916778232"
-     },
-     {
-      "id": "6924437929419268711:4486505173830218704",
-      "name": "Japan Industrial Design Association / JIDA",
-      "note": "",
-      "address": "Japan, 〒106-0032 Tokyo, Minato City, Roppongi, 5 Chome−17−1 AXISビル 4F",
-      "lat": 35.6613221,
-      "lng": 139.73653199999998,
-      "url": "https://maps.google.com/?cid=4486505173830218704"
-     },
-     {
-      "id": "6924437929418211867:-7392509292739854894",
-      "name": "Living Motif",
-      "note": "Claude rec",
-      "address": "Japan, 〒106-0032 Tokyo, Minato City, Roppongi, 5 Chome−17−17-1 ＡＸＩＳビル",
-      "lat": 35.661421,
-      "lng": 139.7366193,
-      "url": "https://maps.google.com/?cid=11054234780969696722"
      }
     ],
     [
