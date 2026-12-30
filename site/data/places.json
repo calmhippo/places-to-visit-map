@@ -45,15 +45,6 @@
       "url": "https://maps.google.com/?cid=16460485020075687377"
      },
      {
-      "id": "6924437416851505101:4407589467395726153",
-      "name": "Onitsuka Tiger NIPPON MADE Tokyo Midtown Yaesu Store",
-      "note": "",
-      "address": "Japan, 〒104-0028 Tokyo, Chuo City, Yaesu, 2 Chome−2−1 東京ミッドタウン八重洲 1F",
-      "lat": 35.6794084,
-      "lng": 139.7689311,
-      "url": "https://maps.google.com/?cid=4407589467395726153"
-     },
-     {
       "id": "6924437772916178477:8451768173146282357",
       "name": "Onitsuka Tiger Orange Concept Store",
       "note": "",
@@ -88,6 +79,15 @@
       "lat": 35.6723995,
       "lng": 139.7644109,
       "url": "https://maps.google.com/?cid=12020474140108418944"
+     },
+     {
+      "id": "6924438248886883183:5036491705805576403",
+      "name": "Uniqlo Ginza Flagship Store",
+      "note": "",
+      "address": "Japan, 〒104-0061 Tokyo, Chuo City, Ginza, 6 Chome−9−5 ギンザコマツ東館 １階～１２階",
+      "lat": 35.6702448,
+      "lng": 139.76346859999998,
+      "url": "https://maps.google.com/?cid=5036491705805576403"
      }
     ],
     [
@@ -224,64 +224,6 @@
     ],
     [
      {
-      "id": "6924438485963897651:2542779958082201348",
-      "name": "BicCamera AKIBA",
-      "note": "",
-      "address": "4 Chome-1-１ Sotokanda, Chiyoda City, Tokyo 101-0021, Japan",
-      "lat": 35.6997609,
-      "lng": 139.7716629,
-      "url": "https://maps.google.com/?cid=2542779958082201348"
-     },
-     {
-      "id": "6924438486657975663:7061239041517159531",
-      "name": "HARD OFF Akihabara 1st store",
-      "note": "",
-      "address": "Japan, 〒101-0021 Tokyo, Chiyoda City, Sotokanda, 3 Chome−11−2 Rock Building, 2F/3F B1",
-      "lat": 35.7005462,
-      "lng": 139.7705561,
-      "url": "https://maps.google.com/?cid=7061239041517159531"
-     },
-     {
-      "id": "6924441245254605873:-1201487822117008852",
-      "name": "mont-bell Okachimachi Store",
-      "note": "",
-      "address": "Japan, 〒110-0005 Tokyo, Taito City, Ueno, 3 Chome−22−6 コムテラス 御徒町",
-      "lat": 35.7064711,
-      "lng": 139.7737885,
-      "url": "https://maps.google.com/?cid=17245256251592542764"
-     }
-    ],
-    [
-     {
-      "id": "6924441657725917211:-3659030225997626756",
-      "name": "Kamata knife store",
-      "note": "",
-      "address": "Japan, 〒111-0035 Tokyo, Taito City, Nishiasakusa, 2 Chome−6−5 第二吉田ビル",
-      "lat": 35.7130156,
-      "lng": 139.7887826,
-      "url": "https://maps.google.com/?cid=14787713847711924860"
-     },
-     {
-      "id": "6924441373123319785:2418258086178203790",
-      "name": "Kitchen World TDI",
-      "note": "",
-      "address": "Japan, 〒111-0036 Tokyo, Taito City, Matsugaya, 1 Chome−9−12 ＳＰＫビル 1F",
-      "lat": 35.7114207,
-      "lng": 139.7882017,
-      "url": "https://maps.google.com/?cid=2418258086178203790"
-     },
-     {
-      "id": "6924441893078065651:7996039845670267889",
-      "name": "Niimi Kitchenware",
-      "note": "",
-      "address": "1 Chome-4-4 Nishiasakusa, Taito City, Tokyo 111-0035, Japan",
-      "lat": 35.7105867,
-      "lng": 139.7884556,
-      "url": "https://maps.google.com/?cid=7996039845670267889"
-     }
-    ],
-    [
-     {
       "id": "6924437540299133721:2847937113865950816",
       "name": "Bar TRAM",
       "note": "",
@@ -298,6 +240,26 @@
       "lat": 35.648418,
       "lng": 139.70795099999998,
       "url": "https://maps.google.com/?cid=7971247173051187300"
+     }
+    ],
+    [
+     {
+      "id": "6924438485963897651:2542779958082201348",
+      "name": "BicCamera AKIBA",
+      "note": "",
+      "address": "4 Chome-1-１ Sotokanda, Chiyoda City, Tokyo 101-0021, Japan",
+      "lat": 35.6997609,
+      "lng": 139.7716629,
+      "url": "https://maps.google.com/?cid=2542779958082201348"
+     },
+     {
+      "id": "6924438486657975663:7061239041517159531",
+      "name": "HARD OFF Akihabara 1st store",
+      "note": "",
+      "address": "Japan, 〒101-0021 Tokyo, Chiyoda City, Sotokanda, 3 Chome−11−2 Rock Building, 2F/3F B1",
+      "lat": 35.7005462,
+      "lng": 139.7705561,
+      "url": "https://maps.google.com/?cid=7061239041517159531"
      }
     ],
     [
@@ -375,6 +337,17 @@
     ],
     [
      {
+      "id": "6924437436474068895:5752944925645348638",
+      "name": "KINTO STORE Tokyo",
+      "note": "",
+      "address": "1 Chome-19-12 Aobadai, Meguro City, Tokyo 153-0042, Japan",
+      "lat": 35.647068499999996,
+      "lng": 139.69764229999998,
+      "url": "https://maps.google.com/?cid=5752944925645348638"
+     }
+    ],
+    [
+     {
       "id": "6924442351566372275:4490303138371859698",
       "name": "Leaves Coffee Roasters",
       "note": "Claude rec",
@@ -382,17 +355,6 @@
       "lat": 35.702708099999995,
       "lng": 139.7978324,
       "url": "https://maps.google.com/?cid=4490303138371859698"
-     }
-    ],
-    [
-     {
-      "id": "6924552798341695605:-4117594909605109317",
-      "name": "Montbell Futakotamagawa",
-      "note": "",
-      "address": "",
-      "lat": 35.613313999999995,
-      "lng": 139.6278077,
-      "url": "https://maps.google.com/?cid=14329149164104442299"
      }
     ],
     [
