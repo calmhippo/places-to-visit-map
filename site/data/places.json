@@ -9,89 +9,6 @@
    "groups": [
     [
      {
-      "id": "6924438238451597353:-8467435299051837248",
-      "name": "Ginza Itoya",
-      "note": "",
-      "address": "2 Chome-7-15 Ginza, Chuo City, Tokyo 104-0061, Japan",
-      "lat": 35.6731273,
-      "lng": 139.7672138,
-      "url": "https://maps.google.com/?cid=9979308774657714368"
-     },
-     {
-      "id": "6924438242732911049:2337757795199347901",
-      "name": "HANDS Ginza",
-      "note": "",
-      "address": "Japan, 〒104-0061 Tokyo, Chuo City, Ginza, 2 Chome−2−14 マロニエゲート 15 9F",
-      "lat": 35.6743799,
-      "lng": 139.76540599999998,
-      "url": "https://maps.google.com/?cid=2337757795199347901"
-     },
-     {
-      "id": "6924438236072066409:-335448014958265446",
-      "name": "mont-bell Tokyo Kyobashi",
-      "note": "",
-      "address": "Japan, 〒104-0031 Tokyo, Chuo City, Kyobashi, 3 Chome−1−1 東京スクエアガーデン 1、2階",
-      "lat": 35.6756552,
-      "lng": 139.7690568,
-      "url": "https://maps.google.com/?cid=18111296058751286170"
-     },
-     {
-      "id": "6924437259263467275:-1986259053633864239",
-      "name": "Onitsuka Tiger Ginza Red Concept Store",
-      "note": "",
-      "address": "Seisyokan building, 4 Chome-5-1 Ginza, Chuo City, Tokyo 104-0061, Japan",
-      "lat": 35.672224899999996,
-      "lng": 139.7654835,
-      "url": "https://maps.google.com/?cid=16460485020075687377"
-     },
-     {
-      "id": "6924437772916178477:8451768173146282357",
-      "name": "Onitsuka Tiger Orange Concept Store",
-      "note": "",
-      "address": "Japan, 〒104-0061 Tokyo, Chuo City, Ginza, 6 Chome−5−6 銀座美術館ビル",
-      "lat": 35.6709342,
-      "lng": 139.76189159999998,
-      "url": "https://maps.google.com/?cid=8451768173146282357"
-     },
-     {
-      "id": "6924438235143499885:-3225035568714630157",
-      "name": "POSTALCO",
-      "note": "Claude rec ",
-      "address": "Japan, 〒104-0031 Tokyo, Chuo City, Kyobashi, 2 Chome−2−1 エドグラン1階",
-      "lat": 35.6775033,
-      "lng": 139.7693519,
-      "url": "https://maps.google.com/?cid=15221708504994921459"
-     },
-     {
-      "id": "6924437354379934999:5742565192093016895",
-      "name": "SEIKO DREAM SQUARE",
-      "note": "",
-      "address": "4 Chome-4-10 Ginza, Chuo City, Tokyo 104-0061, Japan",
-      "lat": 35.6717823,
-      "lng": 139.764609,
-      "url": "https://maps.google.com/?cid=5742565192093016895"
-     },
-     {
-      "id": "6924437678515377995:-6426269933601132672",
-      "name": "The Seiko Museum Ginza",
-      "note": "",
-      "address": "4 Chome-3-13 Ginza, Chuo City, Tokyo 104-0061, Japan",
-      "lat": 35.6723995,
-      "lng": 139.7644109,
-      "url": "https://maps.google.com/?cid=12020474140108418944"
-     },
-     {
-      "id": "6924438248886883183:5036491705805576403",
-      "name": "Uniqlo Ginza Flagship Store",
-      "note": "",
-      "address": "Japan, 〒104-0061 Tokyo, Chuo City, Ginza, 6 Chome−9−5 ギンザコマツ東館 １階～１２階",
-      "lat": 35.6702448,
-      "lng": 139.76346859999998,
-      "url": "https://maps.google.com/?cid=5036491705805576403"
-     }
-    ],
-    [
-     {
       "id": "6924439171013348237:4586575570870930948",
       "name": "BIG LOVE Records",
       "note": "Claude rec. vinyl and beer",
@@ -144,6 +61,62 @@
       "lat": 35.6591041,
       "lng": 139.703742,
       "url": "https://maps.google.com/?cid=3930316410239741589"
+     }
+    ],
+    [
+     {
+      "id": "6924438242732911049:2337757795199347901",
+      "name": "HANDS Ginza",
+      "note": "",
+      "address": "Japan, 〒104-0061 Tokyo, Chuo City, Ginza, 2 Chome−2−14 マロニエゲート 15 9F",
+      "lat": 35.6743799,
+      "lng": 139.76540599999998,
+      "url": "https://maps.google.com/?cid=2337757795199347901"
+     },
+     {
+      "id": "6924437259263467275:-1986259053633864239",
+      "name": "Onitsuka Tiger Ginza Red Concept Store",
+      "note": "",
+      "address": "Seisyokan building, 4 Chome-5-1 Ginza, Chuo City, Tokyo 104-0061, Japan",
+      "lat": 35.672224899999996,
+      "lng": 139.7654835,
+      "url": "https://maps.google.com/?cid=16460485020075687377"
+     },
+     {
+      "id": "6924437772916178477:8451768173146282357",
+      "name": "Onitsuka Tiger Orange Concept Store",
+      "note": "",
+      "address": "Japan, 〒104-0061 Tokyo, Chuo City, Ginza, 6 Chome−5−6 銀座美術館ビル",
+      "lat": 35.6709342,
+      "lng": 139.76189159999998,
+      "url": "https://maps.google.com/?cid=8451768173146282357"
+     },
+     {
+      "id": "6924438235143499885:-3225035568714630157",
+      "name": "POSTALCO",
+      "note": "Claude rec ",
+      "address": "Japan, 〒104-0031 Tokyo, Chuo City, Kyobashi, 2 Chome−2−1 エドグラン1階",
+      "lat": 35.6775033,
+      "lng": 139.7693519,
+      "url": "https://maps.google.com/?cid=15221708504994921459"
+     },
+     {
+      "id": "6924437354379934999:5742565192093016895",
+      "name": "SEIKO DREAM SQUARE",
+      "note": "",
+      "address": "4 Chome-4-10 Ginza, Chuo City, Tokyo 104-0061, Japan",
+      "lat": 35.6717823,
+      "lng": 139.764609,
+      "url": "https://maps.google.com/?cid=5742565192093016895"
+     },
+     {
+      "id": "6924437678515377995:-6426269933601132672",
+      "name": "The Seiko Museum Ginza",
+      "note": "",
+      "address": "4 Chome-3-13 Ginza, Chuo City, Tokyo 104-0061, Japan",
+      "lat": 35.6723995,
+      "lng": 139.7644109,
+      "url": "https://maps.google.com/?cid=12020474140108418944"
      }
     ],
     [
